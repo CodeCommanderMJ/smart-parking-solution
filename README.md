@@ -35,4 +35,9 @@ Parking contractors often under-report vehicle counts to avoid higher payments, 
 - **Version Control:** Git & GitHub 🐙  
 
 ---
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/619bb13c-051f-4672-8b1c-2ff24e760857" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2e39cd89-a462-477a-be07-63b7aa0c7ff0" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b2ad699a-7359-4d36-b2ed-e5b67627712e" />
 
